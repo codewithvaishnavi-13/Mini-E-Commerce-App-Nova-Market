@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nova Market — Shop Smarter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a class="brand" href="#"><span class="brand-mark">N</span> nova<span>market</span></a>
+    <div class="nav-right">
+      <a href="#products" class="nav-link">Shop</a>
+      <button class="cart-button" id="openCart" aria-label="Open cart">🛒 <span>Cart</span><b id="cartCount">0</b></button>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">CURATED FINDS · EVERYDAY ESSENTIALS</p>
+        <h1>Good things.<br><em>Better prices.</em></h1>
+        <p class="hero-description">Discover thoughtfully picked favorites for your everyday life.</p>
+        <a class="hero-cta" href="#products">Explore collection <span>↗</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-circle"></div><div class="art-card art-one">✦<small>DAILY<br>ESSENTIALS</small></div>
+        <div class="art-card art-two">✧</div><div class="art-card art-three">N</div>
+        <div class="art-caption">A little upgrade<br>for your everyday.</div>
+      </div>
+    </section>
+
+    <section class="shop-section" id="products">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE COLLECTION</p><h2>Shop our favorites</h2></div>
+        <div class="filters" id="filters"></div>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+  </main>
+
+  <footer><span>© 2026 Nova Market</span><span>Made for everyday discovery ✦</span></footer>
+
+  <div class="overlay hidden" id="cartOverlay">
+    <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <div class="drawer-header"><div><p class="eyebrow">YOUR BAG</p><h2 id="cartTitle">Shopping cart</h2></div><button class="icon-button" id="closeCart" aria-label="Close cart">✕</button></div>
+      <div id="cartItems" class="cart-items"></div>
+      <div class="cart-footer"><div class="total-row"><span>Subtotal</span><strong id="cartTotal">₹0</strong></div><p class="cart-note">Taxes and shipping calculated at checkout.</p><button class="checkout-button" id="checkoutBtn">Checkout preview →</button></div>
+    </aside>
+  </div>
+
+  <div class="overlay hidden" id="checkoutOverlay">
+    <div class="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+      <button class="icon-button modal-close" id="closeCheckout" aria-label="Close checkout">✕</button>
+      <div class="success-icon">✓</div>
+      <p class="eyebrow">CHECKOUT PREVIEW</p>
+      <h2 id="checkoutTitle">Looking good!</h2>
+      <p class="modal-copy">Here’s a summary of your order. This demo does not process real payments.</p>
+      <div id="checkoutSummary" class="checkout-summary"></div>
+      <div class="total-row checkout-total"><span>Order total</span><strong id="checkoutTotal">₹0</strong></div>
+      <button class="checkout-button" id="finishCheckout">Got it</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
